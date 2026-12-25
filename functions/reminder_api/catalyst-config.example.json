@@ -1,0 +1,16 @@
+{
+  "deployment": {
+    "name": "reminder_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "PAGE_KEY_HASH": "replace-with-the-hash-from-npm-run-new-key",
+      "SEND_MODE": "dry_run",
+      "BUSINESS_TIME_ZONE": "Europe/Berlin",
+      "BOOKS_API_URL": "https://www.zohoapis.eu",
+      "BOOKS_ORGANIZATION_ID": "replace-me",
+      "BOOKS_CONNECTION": "replace-me"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

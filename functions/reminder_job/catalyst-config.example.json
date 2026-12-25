@@ -1,0 +1,15 @@
+{
+  "deployment": {
+    "name": "reminder_job",
+    "stack": "node24",
+    "type": "job",
+    "env_variables": {
+      "SEND_MODE": "dry_run",
+      "BUSINESS_TIME_ZONE": "Europe/Berlin",
+      "BOOKS_API_URL": "https://www.zohoapis.eu",
+      "BOOKS_ORGANIZATION_ID": "replace-me",
+      "BOOKS_CONNECTION": "replace-me"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

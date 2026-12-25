@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "source": "functions",
+    "targets": ["reminder_api", "reminder_job"],
+    "ignore": []
+  }
+}
